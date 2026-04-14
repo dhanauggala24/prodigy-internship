@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Navbar</title>
+    <style>
+        #navs{
+    position:fixed;
+    top:0px;
+    width:100%;
+    background:pink;
+    padding:15px;
+    transition:0.5s;
+}
+
+#navs ul{
+    list-style:none;
+    display:flex;
+    justify-content:center;
+    margin:0;
+    padding:0;
+}
+
+#navs ul li{
+    margin:0 20px;
+}
+
+#navs ul li a{
+    text-decoration:none;
+    color:white;
+    font-size:16px;
+    padding:8px 12px;
+    transition:0.6s;
+}
+
+#navs ul li a:hover{
+    background-color:white;
+    color:orange;
+}
+
+#navs.scrolled{
+    background:black;
+}
+        body{
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+            color:black;
+            margin:0px;
+            scroll-behavior: smooth;
+
+        }
+        section{
+            height: 100vh;
+            padding-top: 122px;
+            text-align: center;
+
+        }
+        #Home{
+            background-color: blueviolet;
+        }
+        #About{
+            background-color: orange;
+        }
+        #History{
+            background-color: aquamarine;
+        }
+        #Contact us{
+            background-color: chartreuse;
+        }
+        footer{
+            position:fixed;
+            bottom:0;
+            width:100%;
+            text-align:center;
+            background:black;
+            color:white;
+            padding:10px;
+        }
+    
+
+    </style>
+</head>
+<body>
+    <nav id="navs">
+        <ul>
+            <li><a href="#Home">Home</a></li>
+            <li><a href="#About">About</a></li>
+            <li><a href="#History">History</a></li>
+            <li><a href="#ContactUs">Contact Us</a></li>
+            
+        </ul>
+    </nav>
+        <section id="Home">
+            <h1>This is a home page</h1>
+            <p>web development intern</p>
+
+        </section>
+        <section id="About">
+            <h1>This is a about page</h1>
+            <p>You must know about our policies</p>
+
+        </section>
+        <section id="History">
+            <h1>Our journey</h1>
+            <p>Since 2007..</p>
+
+        </section>
+        <section id="ContactUs">
+            <h1>contact page</h1>
+            <p>intern@gmail.com</p>
+
+        </section>
+        <footer>
+                &copy;web development internship
+                @prodigyeducation
+            
+            </footer>
+            <script>
+                window.addEventListener("scroll",function(){
+                    let navbar=document.getElementById("navs");
+                if(window.scrollY>50){
+                    navbar.classList.add("scrolled");
+                }else{
+                    navbar.classList.remove("scrolled");
+                }
+
+                });
+
+            </script>
+</body>
+</html>

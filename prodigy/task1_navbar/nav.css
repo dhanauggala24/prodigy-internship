@@ -1,0 +1,68 @@
+/* Reset */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Navbar */
+#navbar{
+    position: fixed;
+    top:0;
+    width:100%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 50px;
+    background:transparent;
+    transition:0.3s;
+}
+
+/* Logo */
+.logo{
+    font-size:24px;
+    font-weight:bold;
+}
+
+/* Menu */
+.nav-links{
+    list-style:none;
+    display:flex;
+}
+
+.nav-links li{
+    margin-left:30px;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:black;
+    font-size:18px;
+    transition:0.3s;
+}
+
+/* Hover Effect */
+.nav-links a:hover{
+    color:white;
+    background:#007BFF;
+    padding:8px 15px;
+    border-radius:5px;
+}
+
+/* Navbar when scrolled */
+#navbar.scrolled{
+    background:#333;
+    color:white;
+}
+
+#navbar.scrolled a{
+    color:white;
+}
+
+/* Page Content */
+.content{
+    margin-top:120px;
+    height:2000px;
+    padding:40px;
+}
